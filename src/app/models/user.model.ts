@@ -1,8 +1,8 @@
-export interface LoginInterface {
+export interface LoginResponse {
   token: string;
 }
 
-export interface RegisterInterface {
+export interface RegisterResponse {
   id: string;
   fullName: string;
   email: string;
