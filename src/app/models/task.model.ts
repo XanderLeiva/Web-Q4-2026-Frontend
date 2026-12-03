@@ -12,3 +12,4 @@ export interface TaskDto {
   description: string;
   priority: string;
 }
+
