@@ -1,10 +1,36 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Title</title>
-</head>
-<body>
+<div class="Login-container">
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>
+          Iniciar Sesion
+      </mat-card-title>
+    </mat-card-header>
 
-</body>
-</html>
+    <mat-card-content>
+      <mat-form-field appearance="outline">
+        <mat-label>
+          Email
+        </mat-label>
+        <input matInput type="email" [(ngModel)]="email")] placeholder="tu@email.com"/>
+
+        <mat-label>
+          Contraseña
+        </mat-label>
+        <input matInput type="password" [(ngModel)]="password")] placeholder="1edf254"/>
+      </mat-form-field>
+
+      @if (errorMessage) {
+        <p class="error"> {{errorMessage}}</p>
+      }
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button mat-raised-button color="primary" (click)="onLogin()" [disabled]="isLoading"]>
+        {{isLoading ? "Entrando..." : "Iniciar Sesion"}}
+      </button>
+      <a routerLink="/register">
+        No tienes cuenta? Registrate
+      </a>
+    </mat-card-actions>
+  </mat-card>
+</div>
